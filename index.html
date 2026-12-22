@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex Arena (Beta) — download</title>
+<style>
+  :root{
+    --bg:#080b11; --panel:#0e141d; --panel2:#121a25; --line:#1d2836;
+    --ink:#e8eef7; --dim:#8fa2b8; --cyan:#35d0ff; --orange:#ffa23c; --green:#3ddc84;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink)}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55;
+    background-image:radial-gradient(900px 500px at 15% -10%,rgba(53,208,255,.16),transparent 60%),
+                     radial-gradient(800px 460px at 90% 0%,rgba(255,162,60,.12),transparent 60%);
+    background-repeat:no-repeat;
+  }
+  a{color:var(--cyan)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  header{padding:56px 0 24px;text-align:center}
+  .kicker{letter-spacing:.32em;font-size:12px;color:var(--dim);text-transform:uppercase}
+  h1{font-size:clamp(38px,7vw,74px);line-height:.95;margin:14px 0 10px;letter-spacing:-.02em}
+  h1 span{color:var(--cyan)}
+  .tag{color:var(--dim);font-size:17px;max-width:640px;margin:0 auto}
+  .pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:22px 0 0}
+  .pill{border:1px solid var(--line);background:var(--panel);color:var(--dim);
+        padding:6px 12px;border-radius:999px;font-size:12.5px;letter-spacing:.06em}
+  .pill b{color:var(--ink);font-weight:600}
+
+  .dl{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:34px 0 10px}
+  .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);
+        border-radius:16px;padding:20px}
+  .card h3{margin:0 0 2px;font-size:17px}
+  .card .meta{color:var(--dim);font-size:13px;margin-bottom:14px}
+  .btn{display:block;text-align:center;text-decoration:none;font-weight:700;letter-spacing:.04em;
+       padding:13px 16px;border-radius:11px;border:1px solid transparent;transition:.15s transform,.15s filter}
+  .btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
+  .btn.apk{background:var(--green);color:#04240f}
+  .btn.win{background:var(--cyan);color:#03202b}
+  .btn.lin{background:var(--orange);color:#2a1500}
+  .btn.pending{background:#1a2432;color:var(--dim);border-color:var(--line);cursor:not-allowed}
+  .note{color:var(--dim);font-size:12px;margin-top:10px;min-height:34px}
+
+  section{margin:56px 0}
+  h2{font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);
+     border-bottom:1px solid var(--line);padding-bottom:12px;margin:0 0 22px}
+
+  .video{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  video{display:block;width:100%;height:auto;background:#000}
+
+  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .feat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .feat h4{margin:0 0 6px;font-size:15px}
+  .feat p{margin:0;color:var(--dim);font-size:13.5px}
+
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:transform .35s ease}
+  figure:hover img{transform:scale(1.03)}
+  figcaption{padding:10px 12px;font-size:12.5px;color:var(--dim)}
+  figcaption b{color:var(--ink);font-weight:600;display:block;font-size:13.5px;margin-bottom:1px}
+
+  footer{border-top:1px solid var(--line);margin-top:64px;padding:26px 0 50px;color:var(--dim);font-size:12.5px;text-align:center}
+
+  @media (max-width:860px){
+    .dl,.features,.gallery{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:560px){
+    .dl,.features,.gallery{grid-template-columns:1fr}
+    header{padding-top:36px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="kicker">Apex Arena</div>
+    <h1>APEX <span>ARENA</span></h1>
+    <p class="tag">Fast arena shooter: eight weapons, a fighter with its own two abilities, five maps,
+      bots, waves, online play with friends, and a Christmas event running to 10 January.</p>
+    <div class="pills">
+      <span class="pill"><b>Beta</b></span>
+      <span class="pill">Android</span>
+      <span class="pill">Windows</span>
+      <span class="pill">Linux</span>
+      <span class="pill">Online play</span>
+      <span class="pill">Bots &amp; waves</span>
+    </div>
+
+    <div class="dl">
+      <div class="card">
+        <h3>Android</h3>
+        <div class="meta">APK · 37.5 MB</div>
+        <a class="btn apk pending" href="#" aria-disabled="true">Download APK</a>
+        <div class="note">Allow "install unknown apps" for your browser or file manager when it asks.</div>
+      </div>
+      <div class="card">
+        <h3>Windows</h3>
+        <div class="meta">64-bit · 114 MB</div>
+        <a class="btn win pending" href="#" aria-disabled="true">Download for Windows</a>
+        <div class="note">Unzip anywhere and run ApexArena.exe. No install needed.</div>
+      </div>
+      <div class="card">
+        <h3>Linux</h3>
+        <div class="meta">64-bit · 81 MB</div>
+        <a class="btn lin pending" href="#" aria-disabled="true">Download for Linux</a>
+        <div class="note">Mark the file as executable (chmod +x) and run it.</div>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Gameplay</h2>
+    <div class="video">
+      <video controls playsinline preload="metadata" poster="img/xmas.jpg">
+        <source src="gameplay.mp4" type="video/mp4">
+        Your browser cannot play this video.
+      </video>
+    </div>
+  </section>
+
+  <section>
+    <h2>What is in it</h2>
+    <div class="features">
+      <div class="feat"><h4>Eight weapons</h4><p>Rifle, SMG, burst rifle, shotgun, sniper, minigun, rocket launcher and a pistol sidearm, plus a snowball cannon for the event.</p></div>
+      <div class="feat"><h4>Fighters with abilities</h4><p>Every character has two of its own: shields, dashes, heals, walls, smoke, flame and more, each on its own cooldown.</p></div>
+      <div class="feat"><h4>Five maps</h4><p>Three indoor arenas, an outdoor yard and the Frostfall snow map, with bots that path and fight on all of them.</p></div>
+      <div class="feat"><h4>Modes</h4><p>Team deathmatch, capture the flag, king of the hill, a wave survival mode with a boss each wave, and weapon duel.</p></div>
+      <div class="feat"><h4>Online with friends</h4><p>Host a match, invite with one tap, or browse public servers. Reconnects if the connection drops.</p></div>
+      <div class="feat"><h4>Your own weapon</h4><p>The Forge builds a custom gun from parts, balanced so it cannot beat the stock weapons outright.</p></div>
+      <div class="feat"><h4>Christmas event</h4><p>Snowball Showdown on Frostfall, a Santa fighter, three festive weapon skins and event missions, running to 10 January.</p></div>
+      <div class="feat"><h4>Progress</h4><p>Points, levels, unlocks, weapon skins, missions and a leaderboard, all saved locally.</p></div>
+      <div class="feat"><h4>Touch controls</h4><p>On-screen sticks, fire, reload, abilities and a button layout you can move around, for phones and tablets.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Screenshots</h2>
+    <div class="gallery">
+      <figure><img src="img/menu.jpg" alt="Main menu" loading="lazy"><figcaption><b>Main menu</b>Your fighter, loadout and play buttons.</figcaption></figure>
+      <figure><img src="img/armory.jpg" alt="Armory" loading="lazy"><figcaption><b>Armory</b>Fighters, weapons and weapon skins, unlocked with points.</figcaption></figure>
+      <figure><img src="img/xmas.jpg" alt="Snowball Showdown" loading="lazy"><figcaption><b>Snowball Showdown</b>Blue against red on Frostfall, first to 30.</figcaption></figure>
+      <figure><img src="img/xmasmenu.jpg" alt="Christmas event" loading="lazy"><figcaption><b>Christmas event</b>Santa in the roster and the festive items free to claim.</figcaption></figure>
+      <figure><img src="img/underdome.jpg" alt="Underdome" loading="lazy"><figcaption><b>Underdome</b>The indoor arena, lit to stay readable in the shadows.</figcaption></figure>
+      <figure><img src="img/world4.jpg" alt="Outdoor arena" loading="lazy"><figcaption><b>Yard</b>The outdoor map, with cover and jump pads.</figcaption></figure>
+      <figure><img src="img/fighters.jpg" alt="Fighters" loading="lazy"><figcaption><b>Fighters</b>Each character has its own silhouette, colour and kit.</figcaption></figure>
+      <figure><img src="img/monsters.jpg" alt="Wave monsters" loading="lazy"><figcaption><b>Waves</b>Four monster looks, with a boss to close out each wave.</figcaption></figure>
+      <figure><img src="img/leaderboard.jpg" alt="Leaderboard" loading="lazy"><figcaption><b>Leaderboard</b>Kills, points and levels across your matches.</figcaption></figure>
+      <figure><img src="img/forge.jpg" alt="Forge" loading="lazy"><figcaption><b>Forge</b>Build a weapon from parts and take it into a match.</figcaption></figure>
+      <figure><img src="img/touch.jpg" alt="Touch controls" loading="lazy"><figcaption><b>Touch controls</b>Sticks and buttons sized and placed for a phone.</figcaption></figure>
+      <figure><img src="img/duel.jpg" alt="Weapon duel" loading="lazy"><figcaption><b>Weapon duel</b>Pick a weapon in 15 seconds, best of five.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Download</h2>
+    <div class="dl">
+      <div class="card">
+        <h3>Android</h3>
+        <div class="meta">APK · 37.5 MB</div>
+        <a class="btn apk pending" href="#" aria-disabled="true">Download APK</a>
+        <div class="note">Android 6 or newer. Allow installs from your browser when prompted.</div>
+      </div>
+      <div class="card">
+        <h3>Windows</h3>
+        <div class="meta">64-bit · 114 MB</div>
+        <a class="btn win pending" href="#" aria-disabled="true">Download for Windows</a>
+        <div class="note">Windows 10 or newer. Unzip, then run ApexArena.exe.</div>
+      </div>
+      <div class="card">
+        <h3>Linux</h3>
+        <div class="meta">64-bit · 81 MB</div>
+        <a class="btn lin pending" href="#" aria-disabled="true">Download for Linux</a>
+        <div class="note">chmod +x ApexArena.x86_64, then run it.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Apex Arena (Beta) · made with Godot 4.6 · builds are unsigned, so your system may ask before running them.
+  </footer>
+</div>
+</body>
+</html>
