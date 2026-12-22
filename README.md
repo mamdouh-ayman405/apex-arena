@@ -10,9 +10,9 @@ friends, and a Christmas event running to 10 January.
 
 | Platform | File | Size |
 | --- | --- | --- |
-| Android | ApexArena.apk | 37.5 MB |
-| Windows | ApexArena.exe | 114 MB |
-| Linux | ApexArena.x86_64 | 81 MB |
+| Android | ApexArena-android.apk | 37.5 MB |
+| Windows | ApexArena-windows.exe | 114 MB |
+| Linux | ApexArena-linux.x86_64 | 81 MB |
 
 Grab them from the [v1.0 release](https://github.com/mamdouh-ayman405/apex-arena/releases/tag/v1.0).
 The builds are unsigned, so your system may ask before running them.
