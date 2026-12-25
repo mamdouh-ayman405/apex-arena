@@ -1,18 +1,24 @@
 # Apex Arena (Beta)
 
-Fast arena shooter made with Godot 4.6: eight weapons plus a sidearm, fighters with their own two abilities,
-five maps, bots, wave survival with a boss each wave, weapon duel, a custom weapon Forge, online play with
-friends, and a Christmas event running to 10 January.
+Fast arena shooter made with Godot 4.6: eleven weapons, ten fighters with two abilities of their own each,
+six maps, a ten-level campaign against monsters, endless waves, solo against bots, team deathmatch, capture
+the flag, king of the hill, a best-of-five weapon duel, a custom weapon Forge, online play with friends, and
+a Christmas event running to 10 January.
 
 **Download page:** https://mamdouh-ayman405.github.io/apex-arena/
 
-## Builds (release v1.1)
+## Builds (v1.29.7)
 
 | Platform | File | Size |
 | --- | --- | --- |
-| Android (arm64-v8a, signed) | ApexArena-android.apk | 37.7 MB |
-| Windows 64-bit | ApexArena-windows.exe | 114.5 MB |
-| Linux 64-bit | ApexArena-linux.x86_64 | 81 MB |
+| Android (arm64-v8a, signed) | download/ApexArena-android.apk | 36.2 MB |
+| Windows 64-bit | download/ApexArena-windows.zip | 45.2 MB |
+| Linux 64-bit | download/ApexArena-linux.zip | 36.4 MB |
+| Source | download/ApexArena-source.zip | 36.3 MB |
 
-Grab them from the [v1.1 release](https://github.com/mamdouh-ayman405/apex-arena/releases/tag/v1.1).
-The builds are unsigned on desktop, so your system may ask before running them.
+The builds sit in `download/` and are served by the download page. The desktop builds are unsigned, so your
+system may ask before running them; the APK is signed with the project keystore, so it installs over the
+previous build.
+
+The version comes from `project.godot` (`config/version`). Re-export from Godot 4.6 with the presets in
+`export_presets.cfg`.
