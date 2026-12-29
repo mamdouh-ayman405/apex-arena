@@ -41,3 +41,29 @@ APK before v1.27.4 was unsigned and Android refused to install it. The preset
 now signs with `android/apexarena.keystore` (alias `apexarena`, credentials in
 `android/KEYSTORE.txt`), so every future export is signed with the same key and
 installs over the previous build.
+
+## v1.31.0 notes
+
+1. **No block-built fighters.** player.gd used to build a box body and then the
+   humanoid model on top; the boxes were hidden only in the physics loop, so any
+   path with processing off (the MY PROFILE preview) drew both. The block body is
+   deleted. `_set_body_visible()` is the only place that shows or hides a body,
+   and `_build_fallback_body()` (rounded capsules and spheres) is used only when a
+   character's GLB is missing.
+
+2. **Battle Royale drops are spread over the map.** `pick_spawn()` returns
+   `_br_scatter_spawn()` in BR: a shuffled grid with more cells than fighters, one
+   fighter per cell, 5 m jitter, everyone facing the centre. Before this, every bot
+   spawned on a 30 m ring around the player and the whole field landed in one
+   corner. The ring is still the rule in the other modes.
+
+3. **Bots think 12 times a second.** `bot.gd AI_STEP = 0.08`. The accumulated step
+   is passed to the brain, so every timer in it still runs on real seconds.
+   Measured on a 1-core headless box, 50-player BR: 82.8 ms/frame before
+   (script 19.7 + physics 63.1), 25.4 ms/frame after (script 1.7 + physics 23.8).
+
+4. **Touch: dragging off a button is a look drag.** A finger that lands on a
+   button and slides more than `DRAG_OFF_PX` (14 px) releases the button and
+   becomes a look finger, so you can aim with the same thumb that is on FIRE.
+   Buttons and the look area were already separate fingers; the harness proves
+   four at once (stick + fire + look + reload).
