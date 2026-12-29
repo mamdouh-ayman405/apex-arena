@@ -29,6 +29,9 @@
   .pill{border:1px solid var(--line);background:var(--panel);color:var(--dim);
         padding:6px 12px;border-radius:999px;font-size:12.5px;letter-spacing:.06em}
   .pill b{color:var(--ink);font-weight:600}
+  .pill.credit{color:var(--ink);border-color:rgba(53,208,255,.45);background:rgba(53,208,255,.08);letter-spacing:.08em}
+  .credit-line{margin-top:10px;font-size:14px;letter-spacing:.14em;color:var(--ink)}
+  .credit-line b{color:var(--cyan);font-weight:700}
 
   .dl{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:34px 0 10px}
   .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);
@@ -84,6 +87,7 @@
       a campaign, endless waves, bots, online play with friends, and a Christmas event running to 10 January.</p>
     <div class="pills">
       <span class="pill"><b>Version 1.31.0</b></span>
+      <span class="pill credit">Made by Mamdouh-Cyber</span>
       <span class="pill"><b>Beta</b></span>
       <span class="pill">Android</span>
       <span class="pill">Windows</span>
@@ -177,6 +181,7 @@
   </section>
 
   <footer>
+    <div class="credit-line">Made by <b>Mamdouh-Cyber</b></div>
     Apex Arena (Beta) · made with Godot 4.6 · the desktop builds are unsigned, so your system may ask before running them; the Android APK is signed.
   </footer>
 </div>
