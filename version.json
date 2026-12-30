@@ -1,18 +1,18 @@
 {
-  "version_code": 13116,
-  "version_name": "1.31.16",
+  "version_code": 13117,
+  "version_name": "1.31.17",
   "apk": "download/ApexArena-android.apk",
-  "notes": "Controller buttons now carry the right names for the pad you plug in: A/B/X/Y on Xbox, cross/circle/square/triangle on PlayStation, Button 1-4 on a pad with no name. The Windows updater now waits for the new build to report in instead of asking the system whether it is running, so a slow start can no longer undo a good update.",
+  "notes": "On Android the update now downloads inside the game and opens the phone's own install screen, so there is no browser and no hunting for the file. Android asks once for permission to install from Apex Arena: Settings > Apps > Apex Arena > Install unknown apps > Allow. If anything goes wrong the DOWNLOAD button is still there.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "253653aefbfe2aed7bd7cf6f820f22a5",
-      "size": 41890422
+      "md5": "94c3886e6a97b89db92eb376e77733db",
+      "size": 41895018
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "2a54ed77d30a459e535a98a83f8f15a0",
-      "size": 50653788
+      "md5": "0eddc3e5fae18319a6d78ce98e0fa46e",
+      "size": 50658402
     }
   }
 }
