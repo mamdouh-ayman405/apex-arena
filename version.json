@@ -1,18 +1,18 @@
 {
-  "version_code": 13118,
-  "version_name": "1.31.18",
+  "version_code": 13119,
+  "version_name": "1.31.19",
   "apk": "download/ApexArena-android.apk",
-  "notes": "Battle Royale has ground under it now, plus a wide bay with a reef town on the bottom. You can swim and dive, and there is a breath meter: stay under too long and your health starts going. Kill the shark at the bottom of the bay and you get the Shark Pistol and unlock SpongeBob as a fighter, who swims in to help you.",
+  "notes": "Fixed: Battle Royale could drop you under the ground. Spawns now sit on the terrain, the ground has a solid slab under it, and a fighter who ends up below it is put back on top. Also: the game deletes the update file it downloaded once the update is in, so it stops taking up space on the phone.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "2efa81bdd8dfbe45e0c873f9c39cb269",
-      "size": 41931229
+      "md5": "56e0e4aed8e28a132038828f00209ff4",
+      "size": 41933404
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "47fa63442c88527e8d65b2758174c525",
-      "size": 50694421
+      "md5": "85e1ae046ac661d2215bc4a633129d40",
+      "size": 50696930
     }
   }
 }
