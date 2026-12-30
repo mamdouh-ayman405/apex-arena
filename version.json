@@ -1,18 +1,18 @@
 {
-  "version_code": 13119,
-  "version_name": "1.31.19",
+  "version_code": 13120,
+  "version_name": "1.31.20",
   "apk": "download/ApexArena-android.apk",
-  "notes": "Fixed: Battle Royale could drop you under the ground. Spawns now sit on the terrain, the ground has a solid slab under it, and a fighter who ends up below it is put back on top. Also: the game deletes the update file it downloaded once the update is in, so it stops taking up space on the phone.",
+  "notes": "The money you collect is now Gcoin, written GC everywhere: the pickups on every map are gold coins with a G on them, the HUD shows TOTAL GC, and kills, boss bonuses and end-of-run scores all read GC. The web shooter is no longer in your starting kit - it is a Spyder reward, so the armory shows it as a Spyder mission until you unlock it. Also fixed: SpongeBob's gun in third person, the water ripples that floated at the shoreline, clearer shallow water, and the character/weapon upgrade buttons now say GC.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "56e0e4aed8e28a132038828f00209ff4",
-      "size": 41933404
+      "md5": "187442ff50403aebcdbe26c1bb32b541",
+      "size": 41934520
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "85e1ae046ac661d2215bc4a633129d40",
-      "size": 50696930
+      "md5": "6cd5653c333be60d7895d59f6421dfc0",
+      "size": 50698120
     }
   }
 }
