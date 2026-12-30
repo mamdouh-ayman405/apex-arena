@@ -1,0 +1,6 @@
+{
+  "version_code": 13113,
+  "version_name": "1.31.13",
+  "apk": "download/ApexArena-android.apk",
+  "notes": "Long banners no longer cross the health bar. Campaign and range death checked. The game now tells you when a newer build is on the site."
+}
