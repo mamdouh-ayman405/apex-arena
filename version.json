@@ -1,18 +1,18 @@
 {
-  "version_code": 13115,
-  "version_name": "1.31.15",
+  "version_code": 13116,
+  "version_name": "1.31.16",
   "apk": "download/ApexArena-android.apk",
-  "notes": "Controller support on Windows and Linux: any Xbox, PlayStation or generic pad - sticks to move and aim, RT to fire, A jump, B reload, X and Y abilities, D-pad to switch weapon, START to pause. Sensitivity and deadzone are in Options. Windows and Linux now update themselves with one button.",
+  "notes": "Controller buttons now carry the right names for the pad you plug in: A/B/X/Y on Xbox, cross/circle/square/triangle on PlayStation, Button 1-4 on a pad with no name. The Windows updater now waits for the new build to report in instead of asking the system whether it is running, so a slow start can no longer undo a good update.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "cbde6f2bf3c2af14e6a09ff364bc256c",
-      "size": 41887010
+      "md5": "253653aefbfe2aed7bd7cf6f820f22a5",
+      "size": 41890422
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "92137d1905f4a0ff6f44fd37460d2964",
-      "size": 50650438
+      "md5": "2a54ed77d30a459e535a98a83f8f15a0",
+      "size": 50653788
     }
   }
 }
