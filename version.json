@@ -1,6 +1,6 @@
 {
-  "version_code": 13113,
-  "version_name": "1.31.13",
+  "version_code": 13114,
+  "version_name": "1.31.14",
   "apk": "download/ApexArena-android.apk",
-  "notes": "Long banners no longer cross the health bar. Campaign and range death checked. The game now tells you when a newer build is on the site."
+  "notes": "The volume slider now matches what you hear: the level is applied once, not twice. Campaign and range death re-checked. The game tells you when a newer build is on the site."
 }
