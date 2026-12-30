@@ -1,6 +1,18 @@
 {
-  "version_code": 13114,
-  "version_name": "1.31.14",
+  "version_code": 13115,
+  "version_name": "1.31.15",
   "apk": "download/ApexArena-android.apk",
-  "notes": "The volume slider now matches what you hear: the level is applied once, not twice. Campaign and range death re-checked. The game tells you when a newer build is on the site."
+  "notes": "Controller support on Windows and Linux: any Xbox, PlayStation or generic pad - sticks to move and aim, RT to fire, A jump, B reload, X and Y abilities, D-pad to switch weapon, START to pause. Sensitivity and deadzone are in Options. Windows and Linux now update themselves with one button.",
+  "builds": {
+    "linux": {
+      "url": "download/ApexArena-linux.zip",
+      "md5": "cbde6f2bf3c2af14e6a09ff364bc256c",
+      "size": 41887010
+    },
+    "windows": {
+      "url": "download/ApexArena-windows.zip",
+      "md5": "92137d1905f4a0ff6f44fd37460d2964",
+      "size": 50650438
+    }
+  }
 }
