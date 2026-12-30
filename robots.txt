@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mamdouh-ayman405.github.io/apex-arena/sitemap.xml
