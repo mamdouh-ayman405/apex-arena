@@ -1,18 +1,18 @@
 {
-  "version_code": 13125,
-  "version_name": "1.31.25",
+  "version_code": 13126,
+  "version_name": "1.31.26",
   "apk": "download/ApexArena-android.apk",
-  "notes": "In Dual each half has its own kill feed: the player who died reads \"X killed YOU\", the other one reads \"X killed P1\" or \"X killed P2\", so a death on one side no longer reads as a death on both. Everything from 1.31.24 is here: Dual on one PC for Windows and Linux with its own setup screen, SpongeBob's Jellyfish Net and Karate Chop, Patrick with his Jelly Blaster, a forward-only slide, and a death line that names the fighter who actually got you.",
+  "notes": "Dual can now be played without a controller: on the DUAL screen the second half can be a bot, with a fighter of your choosing, and it takes a third-person view of its own half so you can watch it. With a pad plugged in the second half is a person again, one button away. Everything from before is here: two players on one PC with a camera and HUD each, SpongeBob's Jellyfish Net and Karate Chop, Patrick with his Jelly Blaster, a forward-only slide, and a kill feed that says YOU only on the half that actually died.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "6788bc15bf028f5c54a4415ac9d42ced",
-      "size": 42084465
+      "md5": "d0e5103d8a50f513c246a87956598ad1",
+      "size": 42085450
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "ee4ca0b6e8eafeda5d3b69bae4e516b0",
-      "size": 50920962
+      "md5": "3c0073254f556c0636af05a6bce1baf5",
+      "size": 50921969
     }
   }
 }
