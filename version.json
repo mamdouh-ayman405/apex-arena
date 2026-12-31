@@ -1,18 +1,18 @@
 {
-  "version_code": 13122,
-  "version_name": "1.31.22",
+  "version_code": 13123,
+  "version_name": "1.31.23",
   "apk": "download/ApexArena-android.apk",
-  "notes": "Fixed the slide pose: he now drops a little and leans back only slightly, with one leg thrown out in front and the other bent under him, so it reads as a slide instead of lying on the floor. Everything from 1.31.21 is here too: the training range is practice with no coins and no GC counter, its controls line sits at the bottom of the screen, Gcoin is collected in the real matches and from kills and wins, and weapon skins show on the gun in first and third person on every weapon.",
+  "notes": "Dual is here: two players on one PC, the screen split in two. Player 1 keeps the keyboard and the mouse, player 2 plays on a controller, and each half has its own camera and its own health, ammo and ability readout. Pick both fighters, the map and how many bots join from the new DUAL screen (Windows and Linux). SpongeBob got two new powers from his own world - a Jellyfish Net that stings and holds everything it lands on, and a Karate Chop that hits hard and throws the target back - and Patrick joins the roster with his Jelly Blaster and the same two powers. The slide now only ever travels forward, and it glides to a stop instead of stopping dead.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "387cdd96acf80d24120ef6aee6afc088",
-      "size": 41940387
+      "md5": "905689c4fa4a6b94274268ab3b4e4e09",
+      "size": 42079221
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "b3994db13dbd173d50108a7f3a6000af",
-      "size": 50703866
+      "md5": "367ca65f5b1c2b4b1b94b371cc4a74d7",
+      "size": 50915814
     }
   }
 }
