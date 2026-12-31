@@ -1,18 +1,18 @@
 {
-  "version_code": 13127,
-  "version_name": "1.31.27",
+  "version_code": 13128,
+  "version_name": "1.31.28",
   "apk": "download/ApexArena-android.apk",
-  "notes": "Dual is two players against each other and nothing else: the bot option is gone. Player 2 can now play on the keyboard on keys of their own - arrows to move, I J K L to look, ENTER to fire, ; jump, ' reload, M sprint, , slide, U O P [ abilities, . and / weapon - so two keyboards, a keyboard plus a controller, or two controllers all work. Both players are paid for their kills, and every half shows its own keys instead of player one's.",
+  "notes": "BOTS is a mode of its own now: one player against a field of bots on a full screen, with a setup screen for your fighter, the map, how many bots, which fighters they use, and four levels. The levels change how the bots actually play - reaction time, how far they notice you, aim, how they move and how often they use a power - and even Medium is a fight. Dual uses the same levels for its bots.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "24c0268a4f888a342bb19bbc4d2a3b3b",
-      "size": 42088971
+      "md5": "905031577bc02150131099cba00eb74e",
+      "size": 42100057
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "18f3a067c271cdc03d0cc046d16c38c5",
-      "size": 50925754
+      "md5": "63535a6366eddb7fc584c8bb4565ceb4",
+      "size": 50936902
     }
   }
 }
