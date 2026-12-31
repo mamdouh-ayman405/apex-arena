@@ -1,18 +1,18 @@
 {
-  "version_code": 13120,
-  "version_name": "1.31.20",
+  "version_code": 13121,
+  "version_name": "1.31.21",
   "apk": "download/ApexArena-android.apk",
-  "notes": "The money you collect is now Gcoin, written GC everywhere: the pickups on every map are gold coins with a G on them, the HUD shows TOTAL GC, and kills, boss bonuses and end-of-run scores all read GC. The web shooter is no longer in your starting kit - it is a Spyder reward, so the armory shows it as a Spyder mission until you unlock it. Also fixed: SpongeBob's gun in third person, the water ripples that floated at the shoreline, clearer shallow water, and the character/weapon upgrade buttons now say GC.",
+  "notes": "The training range is practice again: no coins and no GC counter there. Gcoin is collected in the real matches (Battle Royale, levels, endless), and still comes from kills and wins. Weapon skins now actually show on the gun, in your hands and in third person, on every weapon including the Shark Pistol. New: a slide on the ground (Ctrl / C, R1 on a pad, SLIDE button on a phone) with a body animation - he drops and leans back with a leg thrown forward while sliding.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "187442ff50403aebcdbe26c1bb32b541",
-      "size": 41934520
+      "md5": "794bdf398434e961c7e7d5b7a717d560",
+      "size": 41938544
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "6cd5653c333be60d7895d59f6421dfc0",
-      "size": 50698120
+      "md5": "8f9b77e655aba6360cd14abf272e3658",
+      "size": 50702053
     }
   }
 }
