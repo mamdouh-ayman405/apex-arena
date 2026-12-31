@@ -1,18 +1,18 @@
 {
-  "version_code": 13132,
-  "version_name": "1.31.32",
+  "version_code": 13133,
+  "version_name": "1.31.33",
   "apk": "download/ApexArena-android.apk",
-  "notes": "The in-game Android update now asks Android for the install permission before it downloads anything. When installs are not allowed yet, the panel shows one short line - Allow Apex Arena to install apps, then come back - and opens this app's own page in Settings, so the phone lands on Apex Arena and not on the general list. Coming back re-checks the permission by itself and the download, checksum and installer continue with no second tap; coming back without allowing it puts the line back and leaves the game running. The APK is handed to the system installer as a FileProvider content:// URI with the package MIME type and a read grant, which is what Android 8 and later require and what the old plain open-URI call was missing, and every way it can fail now says why instead of doing nothing.",
+  "notes": "Split screen is rebuilt: each half gets a full-size HUD with its own colours and its own control list, so P2 no longer shows P1's keys, and nothing overlaps or gets cut at the half's edge. The duel weapon panel now sits above the HUD instead of under it, with its four choices in a 3x4 grid inside the panel and the note underneath, and the HUD is muted while the panel is open. The duel lobby says MODE: DUEL - BEST OF 5 and hides the mode switch, and the duel no longer opens with the FIGHT banner on top of the round line. A local player no longer gets a name tag drawn on his own head. Joining a match by code from the command line works again. The experiment switches are off in this build.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "8e82c9e1c11f1c4381074b56070afb56",
-      "size": 42120015
+      "md5": "e21a4d73f2e2b2128e171d82981300a5",
+      "size": 42123846
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "ba8ef4253d5856fdea8d92677562b852",
-      "size": 50956560
+      "md5": "1e4de8836a61b632e9cd7b715b5a98f8",
+      "size": 50960521
     }
   }
 }
