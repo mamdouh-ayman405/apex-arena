@@ -1,18 +1,18 @@
 {
-  "version_code": 13134,
-  "version_name": "1.31.34",
+  "version_code": 13136,
+  "version_name": "1.31.36",
   "apk": "download/ApexArena-android.apk",
-  "notes": "In split screen each fighter's four powers are split across his half instead of piling into one corner: two on the left and two on the right, each chip showing the key that fires it (Q E F G for player one, U O P Z for player two). The ammo panel is scaled into the corner so the right-hand pair has room, and the kill feed is narrower so it clears the banner and stops above them. Player two on the keyboard was missing the gear, quick swap, view and forge keys, and every frame printed fifteen engine errors for the input actions he did not have; those keys now exist (N gear, H swap, Y view, ] forge, Z for the fourth power) and an action with no key is simply not pressed.",
+  "notes": "Fighters no longer start inside the ground. Every spawn and every respawn now asks the map where the surface really is under the fighter and stands him on it, instead of trusting a flat height: on the hills that meant the body was five to seven metres inside the terrain with only the head above the grass. Battle Royale no longer drops anyone on the floor of the bay either, so the match does not open with a swim up from under the water.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "9ce127c4d3958f607f7a266f3a9e6661",
-      "size": 42124483
+      "md5": "672a2dc772ddf16f7ee8cf44c8fcf69d",
+      "size": 42126415
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "612fc138475fe2397c7ddaa0390e79d1",
-      "size": 50961047
+      "md5": "546d735984c631746f5baa5a7089ab8b",
+      "size": 50962654
     }
   }
 }
