@@ -1,18 +1,18 @@
 {
-  "version_code": 13128,
-  "version_name": "1.31.28",
+  "version_code": 13129,
+  "version_name": "1.31.29",
   "apk": "download/ApexArena-android.apk",
-  "notes": "BOTS is a mode of its own now: one player against a field of bots on a full screen, with a setup screen for your fighter, the map, how many bots, which fighters they use, and four levels. The levels change how the bots actually play - reaction time, how far they notice you, aim, how they move and how often they use a power - and even Medium is a fight. Dual uses the same levels for its bots.",
+  "notes": "Battle Royale online is playable: the storm runs on the host and every player follows the same ring, the bots are the host's, and a friend who joins takes a bot's slot so the room stays forty. A player who joins a match already running now gets his own fighter and camera instead of a blank screen, and the alive count and storm timer show on every player's screen, not only the host's. The main menu lists all four of a fighter's abilities without spilling over the rank line, and SOLO vs BOTS opens the BOTS screen.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "905031577bc02150131099cba00eb74e",
-      "size": 42100057
+      "md5": "80ad8a7bb7287e06117f17c62f49f260",
+      "size": 42103589
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "63535a6366eddb7fc584c8bb4565ceb4",
-      "size": 50936902
+      "md5": "bcadb131bf3420e46e12c113dab2cdc2",
+      "size": 50940131
     }
   }
 }
