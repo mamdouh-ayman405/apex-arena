@@ -6,13 +6,13 @@
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "7f72d01d659d4f6a5680cd619d95dd7b",
-      "size": 42113948
+      "md5": "61888512cc20ca8a8b7b1d8e1fa4b420",
+      "size": 42116377
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "e000a0bb62132eeb97bf2ab3d4098e29",
-      "size": 50950509
+      "md5": "8f7e7290f9fa60b8078d82245735da4c",
+      "size": 50952945
     }
   }
 }
