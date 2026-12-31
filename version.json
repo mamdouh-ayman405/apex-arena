@@ -1,18 +1,18 @@
 {
-  "version_code": 13124,
-  "version_name": "1.31.24",
+  "version_code": 13125,
+  "version_name": "1.31.25",
   "apk": "download/ApexArena-android.apk",
-  "notes": "Dual screen on one PC (Windows and Linux): two players, the screen split in two, each with a camera and a full HUD - player 1 on keyboard and mouse, player 2 on a controller, with a DUAL screen to pick both fighters, the map and the bots. SpongeBob has two new powers from his own world: a Jellyfish Net that stings and holds everything it lands on, and a Karate Chop that hits hard and throws the target back. Patrick joins with his Jelly Blaster and the same two powers. The slide only ever travels forward now and glides to a stop, and the death line names the fighter who actually got you, the same name the kill feed shows.",
+  "notes": "In Dual each half has its own kill feed: the player who died reads \"X killed YOU\", the other one reads \"X killed P1\" or \"X killed P2\", so a death on one side no longer reads as a death on both. Everything from 1.31.24 is here: Dual on one PC for Windows and Linux with its own setup screen, SpongeBob's Jellyfish Net and Karate Chop, Patrick with his Jelly Blaster, a forward-only slide, and a death line that names the fighter who actually got you.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "760b9867d69d0e6f17b5eceb2468693a",
-      "size": 42084309
+      "md5": "6788bc15bf028f5c54a4415ac9d42ced",
+      "size": 42084465
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "1bb49a9642bb42912f84da10dac69ba2",
-      "size": 50920834
+      "md5": "ee4ca0b6e8eafeda5d3b69bae4e516b0",
+      "size": 50920962
     }
   }
 }
