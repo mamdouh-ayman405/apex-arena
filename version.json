@@ -1,18 +1,18 @@
 {
-  "version_code": 13126,
-  "version_name": "1.31.26",
+  "version_code": 13127,
+  "version_name": "1.31.27",
   "apk": "download/ApexArena-android.apk",
-  "notes": "Dual can now be played without a controller: on the DUAL screen the second half can be a bot, with a fighter of your choosing, and it takes a third-person view of its own half so you can watch it. With a pad plugged in the second half is a person again, one button away. Everything from before is here: two players on one PC with a camera and HUD each, SpongeBob's Jellyfish Net and Karate Chop, Patrick with his Jelly Blaster, a forward-only slide, and a kill feed that says YOU only on the half that actually died.",
+  "notes": "Dual is two players against each other and nothing else: the bot option is gone. Player 2 can now play on the keyboard on keys of their own - arrows to move, I J K L to look, ENTER to fire, ; jump, ' reload, M sprint, , slide, U O P [ abilities, . and / weapon - so two keyboards, a keyboard plus a controller, or two controllers all work. Both players are paid for their kills, and every half shows its own keys instead of player one's.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "d0e5103d8a50f513c246a87956598ad1",
-      "size": 42085450
+      "md5": "24c0268a4f888a342bb19bbc4d2a3b3b",
+      "size": 42088971
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "3c0073254f556c0636af05a6bce1baf5",
-      "size": 50921969
+      "md5": "18f3a067c271cdc03d0cc046d16c38c5",
+      "size": 50925754
     }
   }
 }
