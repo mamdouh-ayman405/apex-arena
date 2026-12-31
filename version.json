@@ -1,8 +1,8 @@
 {
-  "version_code": 13130,
-  "version_name": "1.31.30",
+  "version_code": 13131,
+  "version_name": "1.31.31",
   "apk": "download/ApexArena-android.apk",
-  "notes": "Every fighter is now a real character instead of a stack of blocks. SpongeBob keeps his sponge shape as a rounded box with pores, a proper shirt, tie and trousers, jointed arms with elbows and hands with fingers, and a white cuff at each wrist; Patrick keeps his starfish shape with his arms on the two lower points, longer legs with bigger feet, and a face flat on the star. The profile, the BOTS and DUAL setup screens and the online lobby now show the fighter itself standing there, built by the same code the match spawns, instead of only a name in a grid. The third-person camera sits closer so the fighter reads at a glance, and the back of a body is a clean convex surface rather than a sunken panel.",
+  "notes": "Patrick is one starfish again: five points and nothing else. The top point is his head with the face on it, the two side points are his arms and end in hands, and the two lower points are his legs and end in feet, so there are no separate legs under the body any more. His green shorts sit low on the star over the base of the two leg points, with the purple flowers on them, and the middle of the star is rounder and heavier so he does not read as a stick figure. He also has his full kit of four abilities now - Jellyfish Net, Karate Chop, Rock Wall and Star Spin - where he used to have two, and his third-person gun is held in his hand instead of hanging at his feet. The third-person camera now measures the ground under it and stays above it, which fixes the black half-screen when a fighter stood on a hill.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
