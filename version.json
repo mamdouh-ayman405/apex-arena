@@ -1,18 +1,18 @@
 {
-  "version_code": 13121,
-  "version_name": "1.31.21",
+  "version_code": 13122,
+  "version_name": "1.31.22",
   "apk": "download/ApexArena-android.apk",
-  "notes": "The training range is practice again: no coins and no GC counter there, and its controls line now sits at the bottom of the screen instead of across the middle of the view. Gcoin is collected in the real matches (Battle Royale, levels, endless), and still comes from kills and wins. Weapon skins now actually show on the gun, in your hands and in third person, on every weapon including the Shark Pistol. New: a slide on the ground (Ctrl / C, R1 on a pad, SLIDE button on a phone) with a body animation - he drops low and leans back with both legs out in front while sliding.",
+  "notes": "Fixed the slide pose: he now drops a little and leans back only slightly, with one leg thrown out in front and the other bent under him, so it reads as a slide instead of lying on the floor. Everything from 1.31.21 is here too: the training range is practice with no coins and no GC counter, its controls line sits at the bottom of the screen, Gcoin is collected in the real matches and from kills and wins, and weapon skins show on the gun in first and third person on every weapon.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "d52052018eaa449276bb596af9989c99",
-      "size": 41940000
+      "md5": "387cdd96acf80d24120ef6aee6afc088",
+      "size": 41940387
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "345c1fd7159021f7827faf22e8aeb362",
-      "size": 50703510
+      "md5": "b3994db13dbd173d50108a7f3a6000af",
+      "size": 50703866
     }
   }
 }
