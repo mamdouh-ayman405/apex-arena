@@ -2,17 +2,17 @@
   "version_code": 13121,
   "version_name": "1.31.21",
   "apk": "download/ApexArena-android.apk",
-  "notes": "The training range is practice again: no coins and no GC counter there. Gcoin is collected in the real matches (Battle Royale, levels, endless), and still comes from kills and wins. Weapon skins now actually show on the gun, in your hands and in third person, on every weapon including the Shark Pistol. New: a slide on the ground (Ctrl / C, R1 on a pad, SLIDE button on a phone) with a body animation - he drops and leans back with a leg thrown forward while sliding.",
+  "notes": "The training range is practice again: no coins and no GC counter there, and its controls line now sits at the bottom of the screen instead of across the middle of the view. Gcoin is collected in the real matches (Battle Royale, levels, endless), and still comes from kills and wins. Weapon skins now actually show on the gun, in your hands and in third person, on every weapon including the Shark Pistol. New: a slide on the ground (Ctrl / C, R1 on a pad, SLIDE button on a phone) with a body animation - he drops low and leans back with both legs out in front while sliding.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "794bdf398434e961c7e7d5b7a717d560",
-      "size": 41938544
+      "md5": "d52052018eaa449276bb596af9989c99",
+      "size": 41940000
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "8f9b77e655aba6360cd14abf272e3658",
-      "size": 50702053
+      "md5": "345c1fd7159021f7827faf22e8aeb362",
+      "size": 50703510
     }
   }
 }
