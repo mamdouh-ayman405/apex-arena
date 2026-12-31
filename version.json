@@ -1,18 +1,18 @@
 {
-  "version_code": 13129,
-  "version_name": "1.31.29",
+  "version_code": 13130,
+  "version_name": "1.31.30",
   "apk": "download/ApexArena-android.apk",
-  "notes": "Battle Royale online is playable: the storm runs on the host and every player follows the same ring, the bots are the host's, and a friend who joins takes a bot's slot so the room stays forty. A player who joins a match already running now gets his own fighter and camera instead of a blank screen, and the alive count and storm timer show on every player's screen, not only the host's. The main menu lists all four of a fighter's abilities without spilling over the rank line, and SOLO vs BOTS opens the BOTS screen.",
+  "notes": "Every fighter is now a real character instead of a stack of blocks. SpongeBob keeps his sponge shape as a rounded box with pores, a proper shirt, tie and trousers, jointed arms with elbows and hands with fingers, and a white cuff at each wrist; Patrick keeps his starfish shape with his arms on the two lower points, longer legs with bigger feet, and a face flat on the star. The profile, the BOTS and DUAL setup screens and the online lobby now show the fighter itself standing there, built by the same code the match spawns, instead of only a name in a grid. The third-person camera sits closer so the fighter reads at a glance, and the back of a body is a clean convex surface rather than a sunken panel.",
   "builds": {
     "linux": {
       "url": "download/ApexArena-linux.zip",
-      "md5": "80ad8a7bb7287e06117f17c62f49f260",
-      "size": 42103589
+      "md5": "7f72d01d659d4f6a5680cd619d95dd7b",
+      "size": 42113948
     },
     "windows": {
       "url": "download/ApexArena-windows.zip",
-      "md5": "bcadb131bf3420e46e12c113dab2cdc2",
-      "size": 50940131
+      "md5": "e000a0bb62132eeb97bf2ab3d4098e29",
+      "size": 50950509
     }
   }
 }
